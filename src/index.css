@@ -1,0 +1,39 @@
+@import "tailwindcss";  
+
+
+@font-face {
+  font-family: "formatJ";
+  src: url("/font/NatureBeautyPersonalUse-9Y2DK.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+.logo {
+  font-family: "formatJ", sans-serif;
+}
+
+.transform {
+  @apply w-40 duration-150 ease-linear 
+}
+.transformBack {
+  @apply w-full duration-150 ease-linear 
+}
+
+.gradient-btn {
+  background: linear-gradient(297deg,#1fb8c5,#6cd1,#a55e0c,#af5483,#c86012);
+  background-size: 300% 300%;
+  animation: gradient-animation 20s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
